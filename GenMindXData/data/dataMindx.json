@@ -1,0 +1,37 @@
+{
+    "branches": [
+        "MindX Phạm Ngũ Lão",
+        "MindX Nguyễn Thị Thập",
+        "MindX Tên Lửa",
+        "MindX Hoàng Đạo Thúy",
+        "MindX Nguyễn Văn Cừ",
+        "MindX Tây Thạnh",
+        "MindX Lũy Bán Bích",
+        "MindX Trường Chinh",
+        "MindX Nguyễn Văn Cừ",
+        "MindX 3T2",
+        "MindX Online"
+    ],
+    "course_categories": [
+        "Data Analysis",
+        "Backend Development",
+        "Python Foundation",
+        "System Design",
+        "Business Analysis",
+        "Frontend Development",
+        "UI/UX Design",
+        "Finance Analysis",
+        "Marketing Analysis"
+    ],
+    "dropout_reasons": [
+        "Personal Reason",
+        "Schedule Conflict",
+        "Course Too Hard",
+        "Health Issue",
+        "Lost Interest",
+        "Job Opportunity",
+        "Family Issue",
+        "Boring Course",
+        "Other"
+    ]
+}
