@@ -4,7 +4,7 @@ import random
 from datetime import datetime, timedelta
 
 # 1. Thiết lập thông số cơ bản
-NUM_ROWS = 10000
+NUM_ROWS = 11072
 np.random.seed(42) # Để mỗi lần chạy ra đúng 1 kết quả giống nhau
 
 # Đọc dữ liệu từ file JSON
@@ -31,7 +31,7 @@ while total_generated < NUM_ROWS:
     class_code = f"{course[:2].upper()}-{random.randint(1, 99):02d}"
     
     # Random ngày nhập học chung cho cả lớp
-    start_date = datetime(2024, 1, 1)
+    start_date = datetime(2025, 1, 1)
     random_days = random.randint(0, 700)
     enroll_date = (start_date + timedelta(days=random_days)).strftime('%Y-%m-%d')
     

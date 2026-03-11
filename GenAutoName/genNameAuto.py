@@ -11,9 +11,9 @@ print("---- 1. Random in list ----")
 with open('data/dataName.json', 'r', encoding='utf-8') as f:
     data_name = json.load(f)
 
-last_names = data_name.get("last_names", [])
-middle_names = data_name.get("middle_names", [])
-first_names = data_name.get("first_names", [])
+last_names = data_name.get("last_name", [])
+middle_names = data_name.get("middle_name", [])
+first_names = data_name.get("first_name", [])
 
 def random_name(lenStr):
     return f"{rd.choice(last_names)} {rd.choice(first_names)}" if lenStr < 2 else f"{rd.choice(last_names)} {rd.choice(middle_names)} {rd.choice(first_names)}"
@@ -28,7 +28,7 @@ try:
     for i in range(ss_count):
         student_name = random_name(rand_len)
         class_A.append(student_name)
-        print(f"{i+1}. {student_name}")
+        print(f"{student_name}")
 
 except Exception as e:
     print(e)
